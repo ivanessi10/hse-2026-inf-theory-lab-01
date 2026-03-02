@@ -62,6 +62,7 @@ from .encoders.prefix_code_tree import (
     PrefixCodeTree as PrefixCodeTree,
     TreeNode as TreeNode,
 )
+from .encoders.huffman_ngram import HuffmanNgramCoder as HuffmanNgramCoder
 
 # Re-export from experiment module
 from .experiment import (
@@ -104,6 +105,7 @@ __all__ = [
     "PrefixEncoderDecoder",
     "PrefixCodeTree",
     "TreeNode",
+    "HuffmanNgramCoder",
     # Experiment framework
     "ExperimentRunner",
     "ExperimentResult",

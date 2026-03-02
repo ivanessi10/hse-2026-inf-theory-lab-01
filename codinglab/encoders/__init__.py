@@ -19,10 +19,12 @@ from .prefix_code_tree import (
     PrefixCodeTree as PrefixCodeTree,
     TreeNode as TreeNode,
 )
+from .huffman_ngram import HuffmanNgramCoder as HuffmanNgramCoder
 
 __all__ = [
     "IdentityEncoder",
     "PrefixEncoderDecoder",
     "PrefixCodeTree",
     "TreeNode",
+    "HuffmanNgramCoder",
 ]
