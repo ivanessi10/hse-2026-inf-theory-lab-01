@@ -33,6 +33,7 @@ class TestShannonFanoEliasBinaryCoder:
         """Test that generated codes form a prefix-free set."""
         probs = OrderedDict([("a", 0.5), ("b", 0.3), ("c", 0.2)])
         encoder = ShannonFanoEliasBinaryCoder(probs)
+        assert encoder.code_table is not None
         codes = ["".join(code) for code in encoder.code_table.values()]
         for i, c1 in enumerate(codes):
             for c2 in codes[i + 1 :]:
@@ -43,6 +44,7 @@ class TestShannonFanoEliasBinaryCoder:
         """Test that codes follow lexicographic order of source symbols."""
         probs = OrderedDict([("a", 0.5), ("b", 0.3), ("c", 0.2)])
         encoder = ShannonFanoEliasBinaryCoder(probs)
+        assert encoder.code_table is not None
         codes = ["".join(encoder.code_table[sym]) for sym in encoder.source_alphabet]
         assert codes == sorted(codes)
 
